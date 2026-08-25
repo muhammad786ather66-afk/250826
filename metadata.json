@@ -1,0 +1,6 @@
+{
+  "name": "Countryballs vs Giant Animals",
+  "description": "Ultimate 20-Country Auto-Play Survival Competition across 10 epic levels with physics, AI, dynamic animals, and cinematic cameras.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
